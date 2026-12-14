@@ -135,7 +135,7 @@ int main(int argc,char**argv){
   for(int f=0;f<len;f++){
    int frame=f+start;
    if(motion){if(fread(raw,1,1280*720*3,stdin)!=1280*720*3)return 4;clip.init(1280,720);}
-   if(quick==1&&f!=len/2)continue;
+   if(quick==1 && (id==38 ? (frame!=418 && frame!=451 && frame!=501) : f!=len/2))continue;
    if(quick==2&&frame!=0&&frame!=401&&frame!=440&&frame!=480&&frame!=501)continue;
    float t=f/float(len-1),tm=hero&&!liveEnd?(id==1?f:f-101)*.04f:f*.04f;
    float zoom=hero?1.027f+.010f*tm:1.019f+(.014f+.024f*min(1.f,len/26.f))*t;
