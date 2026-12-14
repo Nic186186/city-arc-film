@@ -1,0 +1,449 @@
+{
+  "city": "琼海",
+  "subtitle": "万泉河收了霞，潭门港开饭了。",
+  "invitation": [
+    "走，去琼海",
+    "到潭门吃海鲜"
+  ],
+  "scenes": [
+    {
+      "label": "琼海的弧度",
+      "image": "river.jpg",
+      "effect": "water",
+      "ink": "light",
+      "credit": "生成示例 · 万泉河意象"
+    },
+    {
+      "label": "万泉河",
+      "image": "set0.jpg",
+      "grid": [
+        4,
+        2,
+        0
+      ],
+      "effect": "still",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "万泉河畔",
+      "image": "set0.jpg",
+      "grid": [
+        4,
+        2,
+        1
+      ],
+      "effect": "still",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "竹排",
+      "image": "set0.jpg",
+      "grid": [
+        4,
+        2,
+        2
+      ],
+      "effect": "still",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "老渡口",
+      "image": "set0.jpg",
+      "grid": [
+        4,
+        2,
+        3
+      ],
+      "effect": "still",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "红旗",
+      "image": "set0.jpg",
+      "grid": [
+        4,
+        2,
+        4
+      ],
+      "effect": "still",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "红星斗笠",
+      "image": "set0.jpg",
+      "grid": [
+        4,
+        2,
+        5
+      ],
+      "effect": "still",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "玉带滩",
+      "image": "set0.jpg",
+      "grid": [
+        4,
+        2,
+        7
+      ],
+      "effect": "still",
+      "y": 174,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "博鳌河口",
+      "image": "set1.jpg",
+      "grid": [
+        4,
+        2,
+        0
+      ],
+      "effect": "still",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "潭门渔排",
+      "image": "set1.jpg",
+      "grid": [
+        4,
+        2,
+        1
+      ],
+      "effect": "still",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "海捞瓷",
+      "image": "set1.jpg",
+      "grid": [
+        4,
+        2,
+        2
+      ],
+      "effect": "still",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "南海航道",
+      "image": "set1.jpg",
+      "grid": [
+        4,
+        2,
+        3
+      ],
+      "effect": "still",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "更路簿",
+      "image": "set1.jpg",
+      "grid": [
+        4,
+        2,
+        5
+      ],
+      "effect": "still",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "潭门赶海",
+      "image": "set1.jpg",
+      "grid": [
+        4,
+        2,
+        4
+      ],
+      "effect": "still",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "潭门港",
+      "image": "set1.jpg",
+      "grid": [
+        4,
+        2,
+        6
+      ],
+      "effect": "still",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "渔网浮标",
+      "image": "set1.jpg",
+      "grid": [
+        4,
+        2,
+        7
+      ],
+      "effect": "still",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "开渔",
+      "image": "set2.jpg",
+      "grid": [
+        4,
+        2,
+        0
+      ],
+      "effect": "still",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "潭门卸鱼",
+      "image": "catch.jpg",
+      "grid": [
+        3,
+        1,
+        0
+      ],
+      "effect": "still",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "鱼市",
+      "image": "set2.jpg",
+      "grid": [
+        4,
+        2,
+        1
+      ],
+      "effect": "still",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "东星斑",
+      "image": "catch.jpg",
+      "grid": [
+        3,
+        1,
+        1
+      ],
+      "effect": "still",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "红花蟹",
+      "image": "set2.jpg",
+      "grid": [
+        4,
+        2,
+        2
+      ],
+      "effect": "still",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "马鲛鱼丸",
+      "image": "set2.jpg",
+      "grid": [
+        4,
+        2,
+        3
+      ],
+      "effect": "steam",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "潭门青龙",
+      "image": "set2.jpg",
+      "grid": [
+        4,
+        2,
+        4
+      ],
+      "effect": "still",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "白灼海虾",
+      "image": "set2.jpg",
+      "grid": [
+        4,
+        2,
+        5
+      ],
+      "effect": "still",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "海胆",
+      "image": "set2.jpg",
+      "grid": [
+        4,
+        2,
+        6
+      ],
+      "effect": "still",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "海鲜粥",
+      "image": "set2.jpg",
+      "grid": [
+        4,
+        2,
+        7
+      ],
+      "effect": "steam",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "鸭羽",
+      "image": "set3.jpg",
+      "grid": [
+        4,
+        2,
+        0
+      ],
+      "effect": "still",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "嘉积鸭",
+      "image": "jiaji.jpg",
+      "grid": [
+        3,
+        1,
+        0
+      ],
+      "effect": "still",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "杂粮街",
+      "image": "set3.jpg",
+      "grid": [
+        4,
+        2,
+        2
+      ],
+      "effect": "still",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "杂粮糕",
+      "image": "set3.jpg",
+      "grid": [
+        4,
+        2,
+        3
+      ],
+      "effect": "still",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "甜薯奶",
+      "image": "set3.jpg",
+      "grid": [
+        4,
+        2,
+        5
+      ],
+      "effect": "still",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "鸡屎藤粑仔",
+      "image": "jiaji.jpg",
+      "grid": [
+        3,
+        1,
+        1
+      ],
+      "effect": "still",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "清补凉",
+      "image": "jiaji.jpg",
+      "grid": [
+        3,
+        1,
+        2
+      ],
+      "effect": "still",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "锚环",
+      "image": "set3.jpg",
+      "grid": [
+        4,
+        2,
+        6
+      ],
+      "effect": "still",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "渔火",
+      "image": "set3.jpg",
+      "grid": [
+        4,
+        2,
+        7
+      ],
+      "effect": "still",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "白切鸭",
+      "image": "set3.jpg",
+      "grid": [
+        4,
+        2,
+        1
+      ],
+      "effect": "steam",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    },
+    {
+      "label": "潭门海鲜",
+      "image": "catch.jpg",
+      "grid": [
+        3,
+        1,
+        2
+      ],
+      "effect": "steam",
+      "y": 264,
+      "credit": "生成示例 · 琼海风物"
+    }
+  ]
+}

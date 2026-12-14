@@ -1,0 +1,4 @@
+interface:
+  display_name: "城市的弧度"
+  short_description: "用同一条自然弧线串起当地地貌、手艺、烟火与一声邀请，制作城市短片"
+  default_prompt: "用 $city-arc-film 做一支 20 秒的城市短片，先核对当地实景，再做弧线匹配和成片。"
